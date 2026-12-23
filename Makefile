@@ -62,3 +62,8 @@ verify:
 
 check: lint verify
 	$(PY) -m pytest tests -q
+
+.PHONY: year-first
+OUT ?= dist/year-first
+year-first:
+	python3 -m local_elections.tools.export_state_catalog "$(OUT)" .

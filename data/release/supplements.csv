@@ -1,0 +1,11 @@
+source_table,n_rows,reason,sha256
+data/release/2001/vp_president_amendments/context_operations.parquet,20,"Audit, amendment or alternate publication",faf50f9d00ecc79b1650bceb4f12d328f41eb1a8d4d872061b247efc08e3e0af
+data/release/2001/vp_president_amendments/page_audit.parquet,18,"Audit, amendment or alternate publication",ff243dd345e1f832eb4867720ec945ace49812ba7c5ba32cbb030735ab1ced5b
+data/release/2001/vp_president_amendments/replacement_section_counts.parquet,16,"Audit, amendment or alternate publication",88de29a5ad784eba31123bc8971542e57daa9c3787e4eab608d530aba0ce35c8
+data/release/2001/vp_president_amendments/vp_president_amendment_operations.parquet,456,"Audit, amendment or alternate publication",78420a21a779ff0df82159fe2846a89d9efaa0d4a67649af1060e0daf2574c1e
+data/release/2019/app_union_counts.parquet,314,"Audit, amendment or alternate publication",8f374e3db261ef0d2d72dee16bae6caa5a1133b31c98898043527a038e8f8445
+data/release/2019/app_winners.parquet,9690,"Audit, amendment or alternate publication",bd697127b66ad45f575364aa315e7ebcfd106c1929c1d31f1c069a99dfd3b01d
+data/release/linkage/vp_2011_2019.parquet,9491,"Linkage, profile or inference supplement",4fecda05b10c0217adfaca8eb712d30d65ae1b08f449e48bb3695cb1ade9708f
+data/release/linkage/vp_2011_2021.parquet,2747,"Linkage, profile or inference supplement",283520d220be730d63a300a33c64ec5c84f83e221d5f3dd13e1ed38f98c20a2e
+data/release/urban/coimbatore_councilors_2022.parquet,100,"Audit, amendment or alternate publication",e733b9cde920edc37bbab044d1f04eec4b748795904f1be0668d809b89ab5ebd
+data/release/urban/reserved_source_conflicts.parquet,2,"Audit, amendment or alternate publication",ccb81062c4c9bda3b3cd793007a6a363c878dcf35388358bd410d66c6b2355da
